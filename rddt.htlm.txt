@@ -1,0 +1,9 @@
+<div style="position:relative; padding-top:56.25%; width:100%; height:0; overflow:hidden; max-width:1000px; margin:auto;">
+  <iframe 
+    src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_rddt&symbol=NASDAQ%3ARDDT&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=0&toolbarbg=f1f3f6&studies=[]&theme=light&style=1&timezone=Etc%2FUTC&withdateranges=1&hidevolume=0&allow_symbol_change=1&details=1&hotlist=1&calendar=1&news=1"
+    style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade" 
+    allowfullscreen>
+  </iframe>
+</div>
